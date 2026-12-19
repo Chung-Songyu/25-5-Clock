@@ -1,0 +1,19 @@
+/* Error Page */
+body {
+    background-image: linear-gradient(135deg, rgba(244, 0, 118, 0.3), rgba(196, 10, 93, 0.3));
+    margin: 0px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Akaya Telivigala', cursive;
+}
+
+#pageNotFound {
+    font-size: 60px;
+}
+
+#returnToHomepage {
+    font-size: 28px;
+}

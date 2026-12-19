@@ -1,0 +1,59 @@
+$green: rgba(170, 250, 190, 1);
+$break: blue;
+$session: rgba(61, 36, 0, 1);
+$error: red;
+$text-shadow: 2px 2px rgba(255, 255, 255, 0.6);
+
+body {
+    background-image: linear-gradient(135deg, rgba(244, 0, 118, 0.3), rgba(196, 10, 93, 0.3));
+    font-family: 'Akaya Telivigala', cursive;
+    font-size: 28px;
+}
+
+/* Title */
+#title {
+    color: $green;
+    font-size: 44px;
+    text-shadow: 2px 2px rgba(60, 140, 80, 1), 3px 3px rgba(0, 0, 0, 1);
+}
+
+/* Break */
+#break-label, .break-period {
+    color: $break;
+}
+
+/* Session */
+#session-label, .session-period {
+    color: $session;
+}
+
+/* Arrow Icons */
+i:hover {
+    cursor: pointer;
+}
+
+/* Error Message */
+#error {
+    color: $error;
+}
+
+/* Timer */
+.timer {
+    font-size: 36px;
+    text-shadow: $text-shadow;
+}
+
+#time-left {
+    margin-top: -15px;
+}
+
+/* Buttons */
+button {
+    background-color: $green;
+    border-radius: 5px;
+    box-shadow: 0 9px 19px rgba(0,0,0,0.19), 0 5px 5px rgba(0,0,0,0.23);
+}
+
+    button:hover {
+        background-color: rgba(142, 212, 159, 1);
+    }
