@@ -1,3 +1,9 @@
 .vs
-.next
+node_modules
 CHANGELOG.md
+
+# Next.js
+.next
+eslint.config.mjs
+jsconfig.json
+next.config.mjs
